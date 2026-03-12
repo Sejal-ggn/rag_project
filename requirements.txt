@@ -1,0 +1,11 @@
+fastapi 
+uvicorn 
+python-dotenv 
+pandas
+passlib[bcrypt] 
+python-jose
+chromadb 
+sentence-transformers
+rank-bm25 
+python-jose[cryptography]
+python-multipart

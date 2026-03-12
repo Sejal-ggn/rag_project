@@ -1,0 +1,47 @@
+[
+  {
+    "student_name": "Rahul Kumar",
+    "marks": 97,
+    "subject": "Mathematics",
+    "grade": "A",
+    "school": "ABC School",
+    "year": 2023,
+    "city": "Delhi"
+  },
+  {
+    "student_name": "Priya Singh",
+    "marks": 92,
+    "subject": "English",
+    "grade": "A",
+    "school": "ABC School",
+    "year": 2023,
+    "city": "Delhi"
+  },
+  {
+    "student_name": "Amit Sharma",
+    "marks": 88,
+    "subject": "Physics",
+    "grade": "B",
+    "school": "Modern School",
+    "year": 2023,
+    "city": "Mumbai"
+  },
+  {
+    "student_name": "Sneha Verma",
+    "marks": 95,
+    "subject": "Mathematics",
+    "grade": "A",
+    "school": "Delhi Public School",
+    "year": 2023,
+    "city": "Delhi"
+  },
+  {
+    "student_name": "Rohan Gupta",
+    "marks": 91,
+    "subject": "Chemistry",
+    "grade": "A",
+    "school": "Modern School",
+    "year": 2023,
+    "city": "Bangalore"
+  }
+]
